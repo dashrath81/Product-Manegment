@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "id": "427b",
+      "title": "The Secrets of Secretc",
+      "price": 985,
+      "image": "https://m.media-amazon.com/images/I/51lLR-NSL7L._SY445_SX342_FMwebp_.jpg",
+      "category": "Books"
+    },
+    {
+      "id": "bb0d",
+      "title": "NOBERO Men's Regular Fit T-Shirt",
+      "price": 550,
+      "image": "https://m.media-amazon.com/images/I/518SoBOdmpL._SX679_.jpg",
+      "category": "Clothing"
+    },
+    {
+      "id": "1ea6",
+      "title": "NOBERO Men's Cotton Oversized Fit Graphic Print T-Shirt",
+      "price": 450,
+      "image": "https://m.media-amazon.com/images/I/51hQ52cLUPL._SX679_.jpg",
+      "category": "Clothing"
+    },
+    {
+      "id": "1c2a",
+      "title": "Fire-Boltt Ninja Call Pro Plus Smart Watch ",
+      "price": 999,
+      "image": "https://m.media-amazon.com/images/I/61rmkmqD5VL._SX522_.jpg",
+      "category": "Electronics"
+    },
+    {
+      "id": "29e1",
+      "title": "book",
+      "price": 999,
+      "image": "https://m.media-amazon.com/images/I/51T8OXMiB5L._SY445_SX342_FMwebp_.jpg",
+      "category": "Books"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Books"
+    },
+    {
+      "id": "3",
+      "name": "Clothing"
+    }
+  ]
+}
